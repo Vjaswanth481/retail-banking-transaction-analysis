@@ -129,8 +129,3 @@ SQL Data Analytics Project
 
 **Technology:** MySQL 8.0
 
----
-
-**Author:** Your Name
-
-**Role:** Aspiring Data Analyst
